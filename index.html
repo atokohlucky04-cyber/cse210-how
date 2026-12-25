@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>50th Birthday Celebration - Mr. Abiodun Faluyi</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Georgia', serif;
+            background-color: #f4f1ea;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .card {
+            background-color: #fffdf7;
+            max-width: 520px;
+            width: 100%;
+            border: 3px solid #c59d3f;
+            border-radius: 12px;
+            padding: 12px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+            text-align: center;
+        }
+
+        .inner-border {
+            border: 1px solid #c59d3f;
+            border-radius: 8px;
+            padding: 30px 20px;
+        }
+
+        .subtitle {
+            font-size: 0.9rem;
+            letter-spacing: 2px;
+            color: #1c2c4c;
+            text-transform: uppercase;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+
+        .number-50 {
+            font-size: 4.5rem;
+            font-weight: bold;
+            color: #c59d3f;
+            line-height: 1;
+            margin: 10px 0 0;
+            text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.1);
+        }
+
+        .number-50 span {
+            font-size: 1.8rem;
+            vertical-align: super;
+        }
+
+        .birthday-title {
+            font-size: 1.5rem;
+            letter-spacing: 4px;
+            color: #1c2c4c;
+            margin-bottom: 15px;
+            font-weight: bold;
+        }
+
+        .divider {
+            width: 60%;
+            height: 2px;
+            background: linear-gradient(to right, transparent, #c59d3f, transparent);
+            margin: 15px auto;
+        }
+
+        .name {
+            font-size: 1.9rem;
+            color: #1c2c4c;
+            font-weight: bold;
+            letter-spacing: 1px;
+            margin: 10px 0;
+            text-transform: uppercase;
+        }
+
+        .details {
+            text-align: left;
+            margin: 20px auto;
+            max-width: 320px;
+            font-family: Arial, sans-serif;
+        }
+
+        .detail-item {
+            display: flex;
+            align-items: center;
+            margin-bottom: 12px;
+            color: #1c2c4c;
+            font-size: 0.95rem;
+        }
+
+        .icon {
+            font-size: 1.3rem;
+            margin-right: 12px;
+            min-width: 28px;
+            text-align: center;
+        }
+
+        .detail-text strong {
+            display: block;
+            font-size: 0.8rem;
+            color: #c59d3f;
+            text-transform: uppercase;
+        }
+
+        .venue-update {
+            background-color: #fff6e0;
+            border-left: 4px solid #c59d3f;
+            padding: 10px;
+            margin: 15px 0 25px;
+            font-family: Arial, sans-serif;
+            font-size: 0.85rem;
+            color: #4a3b14;
+            border-radius: 4px;
+        }
+
+        /* Photo Gallery & Wishes Section */
+        .gallery-title {
+            font-size: 1rem;
+            letter-spacing: 2px;
+            color: #1c2c4c;
+            text-transform: uppercase;
+            margin-bottom: 15px;
+            font-weight: bold;
+        }
+
+        .wish-card {
+            background-color: #ffffff;
+            border: 1px solid #e6d5a9;
+            border-radius: 10px;
+            overflow: hidden;
+            margin-bottom: 20px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.06);
+        }
+
+        .wish-card img {
+            width: 100%;
+            height: 280px;
+            object-fit: cover;
+            object-position: top;
+            display: block;
+            border-bottom: 3px solid #c59d3f;
+        }
+
+        .wish-text {
+            padding: 15px;
+            font-family: Arial, sans-serif;
+            color: #1c2c4c;
+            font-size: 0.9rem;
+            line-height: 1.5;
+            font-style: italic;
+        }
+
+        .wish-text strong {
+            display: block;
+            color: #c59d3f;
+            font-style: normal;
+            margin-top: 8px;
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .rsvp-section {
+            margin-top: 25px;
+            font-family: Arial, sans-serif;
+        }
+
+        .rsvp-title {
+            font-size: 0.9rem;
+            letter-spacing: 2px;
+            color: #c59d3f;
+            font-weight: bold;
+            margin-bottom: 12px;
+        }
+
+        .whatsapp-btn {
+            display: inline-block;
+            background-color: #25D366;
+            color: #ffffff;
+            text-decoration: none;
+            padding: 10px 16px;
+            margin: 5px;
+            border-radius: 25px;
+            font-size: 0.85rem;
+            font-weight: bold;
+            transition: background-color 0.3s ease;
+        }
+
+        .whatsapp-btn:hover {
+            background-color: #1ebe5d;
+        }
+
+        /* Falcon Tech Footer */
+        .footer {
+            margin-top: 25px;
+            padding-top: 15px;
+            border-top: 1px dashed #c59d3f;
+            font-family: Arial, sans-serif;
+            font-size: 0.8rem;
+            color: #1c2c4c;
+            line-height: 1.5;
+        }
+
+        .footer strong {
+            color: #c59d3f;
+            text-transform: uppercase;
+        }
+
+        .footer a {
+            color: #25D366;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .footer a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        <div class="inner-border">
+            <p class="subtitle">You Are Cordially Invited<br>To The</p>
+
+            <div class="number-50">50<span>th</span></div>
+            <div class="birthday-title">BIRTHDAY</div>
+
+            <div class="divider"></div>
+
+            <h1 class="name">Mr. Abiodun<br>Faluyi</h1>
+
+            <div class="divider"></div>
+
+            <div class="details">
+                <div class="detail-item">
+                    <div class="icon">📅</div>
+                    <div class="detail-text">
+                        <strong>Date</strong>
+                        Saturday, 26 December 2026
+                    </div>
+                </div>
+
+                <div class="detail-item">
+                    <div class="icon">⏰</div>
+                    <div class="detail-text">
+                        <strong>Time</strong>
+                        12:00 PM Prompt
+                    </div>
+                </div>
+
+                <div class="detail-item">
+                    <div class="icon">📍</div>
+                    <div class="detail-text">
+                        <strong>Venue</strong>
+                        Global Suites Hall, Bwari, Abuja
+                    </div>
+                </div>
+            </div>
+
+            <div class="venue-update">
+                <strong>Venue Update:</strong> Now holding at Global Suites Hall. Sorry for the late twist. God bless you all!
+            </div>
+
+            <div class="divider"></div>
+
+            <!-- Photos with Good Wishes -->
+            <h2 class="gallery-title">Golden Jubilee Wishes</h2>
+
+            <div class="wish-card">
+                <img src="images/pic1.jpg" alt="Mr. Abiodun Faluyi in white attire">
+                <div class="wish-text">
+                    "Happy 50th Birthday! Wishing you a golden year filled with overflowing grace, sound health, peace of mind, and endless joy."
+                    <strong>— Cheers to 50 Years</strong>
+                </div>
+            </div>
+
+            <div class="wish-card">
+                <img src="images/pic2.jpg" alt="Mr. Abiodun Faluyi in blue attire">
+                <div class="wish-text">
+                    "Fifty years of impact, wisdom, and blessings. May your new chapter bring greater heights, divine favor, and prosperity in all you do."
+                    <strong>— Long Life &amp; Prosperity</strong>
+                </div>
+            </div>
+
+            <div class="wish-card">
+                <img src="images/pic3.jpg" alt="Mr. Abiodun Faluyi standing by car">
+                <div class="wish-text">
+                    "May your days ahead be brighter, your steps ordered in strength, and your home always filled with laughter and celebration. God bless you richly!"
+                    <strong>— Happy Golden Jubilee</strong>
+                </div>
+            </div>
+
+            <div class="rsvp-section">
+                <p class="rsvp-title">RSVP ON WHATSAPP</p>
+                <a class="whatsapp-btn" href="https://wa.me/2348103542747?text=Hello,%20I%20am%20RSVPing%20for%20Mr.%20Abiodun%20Faluyi's%2050th%20Birthday%20at%20Global%20Suites%20Hall." target="_blank">
+                    💬 08103542747
+                </a>
+                <a class="whatsapp-btn" href="https://wa.me/2348145871867?text=Hello,%20I%20am%20RSVPing%20for%20Mr.%20Abiodun%20Faluyi's%2050th%20Birthday%20at%20Global%20Suites%20Hall." target="_blank">
+                    💬 08145871867
+                </a>
+            </div>
+
+            <!-- Footer -->
+            <div class="footer">
+                Patronize <strong>Falcon Tech</strong> for website, app &amp; other event designs on<br>
+                <a href="https://wa.me/2347060680312?text=Hello%20Falcon%20Tech,%20I%20would%20like%20to%20inquire%20about%20a%20website,%20app,%20or%20event%20invite." target="_blank">
+                    07060680312
+                </a>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
